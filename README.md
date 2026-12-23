@@ -2,7 +2,7 @@
 
 > **保良局百人創客馬拉松 2.0 (INNO MAKETHON 2.0)** 參賽原型（AI × ESG 智慧社區方案）
 >
-> 🌐 **線上互動 Demo (GitHub Pages)**：https://jackyt9561.github.io/ai-smart-community-care/
+> 🌐 **Online Web Page**：https://jackyt9561.github.io/ai-smart-community-care/
 
 ## 🌟 方案簡介
 
